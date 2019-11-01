@@ -40,7 +40,3 @@
 * ### GET /event/search
   * Input: `request.query = ?longitude="search longitude"&latitude="search latitude"&radius="search radius in meters"`
   * Output: `[ "event objects within specified location and radius" ]`
-
-***
-
-***
