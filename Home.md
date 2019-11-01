@@ -13,6 +13,9 @@
 * ### GET /user/following
   * Input: `User Token`
   * Output: `[ { "id": "user id", "name": "user name" } ]`
+* ### GET /user/pending
+  * Input: `User Token`
+  * Output: `[ Event Object ]`
 * ### POST /user/follow
   * Input: `User Token, request.body = { "userToFollowId": "user id to follow" }`
   * Output: `"Successfully followed requested user"`
