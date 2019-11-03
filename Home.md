@@ -46,6 +46,9 @@
 * ### POST /event/invite
   * Input: `request.body = { "invited": [ "id of invited user" ] }`
   * Output: `{ "message": "Event updated with invited users", "data": { "eventId": "updated event id" } }`
-* ### GET /event/search
+* ### GET /event/find
   * Input: `request.query = ?longitude="search longitude"&latitude="search latitude"&radius="search radius in meters"`
   * Output: `[ "event objects within specified location and radius" ]`
+* ### GET /event/search
+  * Input: `User Token, request.query = ?eventName="substring of event name"&categories="category filters entered by user"` (categories are not required) 
+  * Output: `[ "event objects that match substring of event name" ]` (Only events that the user is allowed to see are returned i.e. are public, he is the creator, he follows it, or he was invited)
