@@ -25,6 +25,9 @@
 * ### POST /user/follow
   * Input: `User Token, request.body = { "userToFollowId": "user id to follow" }`
   * Output: `"Successfully followed requested user"`
+* ### POST /user/unfollow
+  * Input: `User Token, request.body = { "userToUnfollowId": "user id to unfollow" }`
+  * Output: `"Successfully unfollowed requested user"`
 * ### POST /user/subscribe
   * Input: `User Token, request.body = { "eventIds": [ "event ids to subscribe to" ] }`
   * Output: `[ "event ids that user successfully subscribed to" ]`
@@ -43,6 +46,9 @@
 * ### PUT /event
   * Input: `User Token, request.body = { "event": { "Updated Event Object" } }`
   * Output: `Updated Event Object`
+* ### DELETE /event
+  * Input: `User Token,``request.body = { "eventId": "Event Id" }`
+  * Output: `{ "message": "Event deleted successfully", "data": { "eventId": "deleted event id" } }`
 * ### POST /event/invite
   * Input: `request.body = { "invited": [ "id of invited user" ] }`
   * Output: `{ "message": "Event updated with invited users", "data": { "eventId": "updated event id" } }`
