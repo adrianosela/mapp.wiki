@@ -16,6 +16,9 @@
 * ### GET /user/pending
   * Input: `User Token`
   * Output: `[ { "id": "event id", "name": "event name" } ]`
+* ### POST /user/declineInvite
+  * Input: `User Token, request.body = { "eventId": "Event Id of invitation" }`
+  * Output: `"Successfully removed event invite"`
 * ### GET /user/subscribed
   * Input: `User Token`
   * Output: `[ { "id": "event id", "name": "event name" } ]`
