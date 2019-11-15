@@ -36,7 +36,7 @@
   * Output: `[ "event ids that user successfully subscribed to" ]`
 * ### GET /user/search
   * Input: `request.query = ?username="user's name or email to search for"`
-  * Output: `[ "user ids that match the entered username (email or name)"]`
+  * Output: `[ { "id": "user id", "name": "user name" } ]`
 
 ## Event Calls
 * ### GET /event
