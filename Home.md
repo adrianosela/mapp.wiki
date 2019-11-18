@@ -34,6 +34,9 @@
 * ### POST /user/subscribe
   * Input: `User Token, request.body = { "eventIds": [ "event ids to subscribe to" ] }`
   * Output: `[ "event ids that user successfully subscribed to" ]`
+* ### POST /user/unsubscribe
+  * Input: `User Token, request.body = { "eventIds": [ "event ids to unsubscribe from" ] }`
+  * Output: `[ "event ids that user is still subscribed to" ]`
 * ### GET /user/search
   * Input: `request.query = ?username="user's name or email to search for"`
   * Output: `[ { "id": "user id", "name": "user name" } ]`
