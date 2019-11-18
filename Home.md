@@ -53,7 +53,7 @@
   * Input: `User Token,``request.query = ?id="event id to delete"`
   * Output: `{ "message": "Event deleted successfully", "data": { "eventId": "deleted event id" } }`
 * ### POST /event/invite
-  * Input: `request.body = { "invited": [ "id of invited user" ] }`
+  * Input: `request.body = { "eventId": "id of event", "invited": [ "id of invited user" ] }`
   * Output: `{ "message": "Event updated with invited users", "data": { "eventId": "updated event id" } }`
 * ### GET /event/find
   * Input: `request.query = ?longitude="search longitude"&latitude="search latitude"&radius="search radius in meters"`
