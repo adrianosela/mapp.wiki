@@ -50,7 +50,7 @@
   * Input: `User Token, request.body = { "event": { "Updated Event Object" } }`
   * Output: `Updated Event Object`
 * ### DELETE /event
-  * Input: `User Token,``request.body = { "eventId": "Event Id" }`
+  * Input: `User Token,``request.query = ?id="event id to delete"`
   * Output: `{ "message": "Event deleted successfully", "data": { "eventId": "deleted event id" } }`
 * ### POST /event/invite
   * Input: `request.body = { "invited": [ "id of invited user" ] }`
