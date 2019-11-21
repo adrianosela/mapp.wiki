@@ -39,7 +39,7 @@
   * Output: `[ "event ids that user is still subscribed to" ]`
 * ### GET /user/search
   * Input: `request.query = ?username="user's name or email to search for"`
-  * Output: `[ { "id": "user id", "name": "user name" } ]`
+  * Output: `[ { "id": "user id", "name": "user name", "friend": bool } ]`
 
 ## Event Calls
 * ### GET /event
