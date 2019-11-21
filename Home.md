@@ -55,6 +55,12 @@
 * ### DELETE /event
   * Input: `User Token,``request.query = ?id="event id to delete"`
   * Output: `{ "message": "Event deleted successfully", "data": { "eventId": "deleted event id" } }`
+* ### GET /event/announcements
+  * Input: `request.query = ?id= "event id to get announcements for"`
+  * Output: `Announcement Object`
+* ### POST /event/announcement
+  * Input: `request.body = { "eventId": "id of event", "message": "announcement message" }`
+  * Output: `{ "Announcement created successfully" }`
 * ### POST /event/invite
   * Input: `request.body = { "eventId": "id of event", "invited": [ "id of invited user" ] }`
   * Output: `{ "message": "Event updated with invited users", "data": { "eventId": "updated event id" } }`
