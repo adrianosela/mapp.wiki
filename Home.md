@@ -50,7 +50,7 @@
             `request.body = { "name": "event name", "description": "event description", "latitude": "event latitude", "longitude": "event longitude", "startTime": "start time of event", "endTime": "end time of event", "public": boolean, "invited": ["Array of invited users"], "categories": ["Array of event categories"] }`
   * Output: `{ "message": "Event created successfully", "data": { "eventId": "created event id" } }`
 * ### PUT /event
-  * Input: `User Token, request.body = { "event": { "Updated Event Object (should contain at least fields from POST)" } }`
+  * Input: `User Token, request.body = { "eventId": "id of event to update", "event": { "Updated Event Object (should contain at least fields from POST)" } }`
   * Output: `Updated Event Object`
 * ### DELETE /event
   * Input: `User Token,``request.query = ?id="event id to delete"`
